@@ -14,7 +14,7 @@
   font-size: 3rem;
   margin-bottom: 0.5rem;
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
-  font-weight: 900; /* bug: muito pesado, deveria ser normal ou bold */
+  font-weight: bold;
 }
 
 .subtitulo {
@@ -42,7 +42,7 @@
   border-radius: 10px;
   outline: none;
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  background-color: #ffffff; /* bug: cor branca no fundo roxo */
+  background-color: #ffffff;
 }
 
 .search-input:focus {
@@ -67,12 +67,12 @@
 }
 
 .search-button:disabled {
-  background-color: #cccccc; /* bug crítico: estava sem ponto e vírgula - CSS quebrado */
+  background-color: #cccccc;
   cursor: not-allowed;
   opacity: 0.6;
 }
 
-.erro-message {
+.error-message {
   max-width: 600px;
   margin: 0 auto 2rem;
   padding: 1rem;
@@ -83,7 +83,7 @@
   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
-.erro-message p {
+.error-message p {
   margin: 0;
   font-size: 1.1rem;
 }
@@ -109,4 +109,3 @@
 .welcome-message p {
   margin: 0;
 }
-/* bug crítico: estava comentado mas na verdade está fechado - verificar outros lugares */
